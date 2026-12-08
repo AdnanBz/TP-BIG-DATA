@@ -1,0 +1,21 @@
+
+
+# Hadoop logs / temp
+# Large generated datasets
+# Local output copies (keep screenshots, not raw outputs)
+# OS
+# Python
+*.log
+*.pyc
+.DS_Store
+.venv/
+Thumbs.db
+__pycache__/
+data/*large*.csv
+data/campus_events_large.csv
+hadoop-3.4.2.tar.gz
+hadoop-3.4.2/
+logs/
+output/*/
+tmp/
+venv/
